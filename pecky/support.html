@@ -1,29 +1,134 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pecky Support</title>
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<main>
-<p class="brand">🐤 Pecky</p>
-<h1>Support</h1>
-<p class="meta">We're happy to help.</p>
-<nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a><a href="delete-account.html">Delete Account</a><a href="support.html">Support</a></nav>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pecky — Support</title>
+    <style>
+      *, *::before, *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
 
-<section>
-<h2>Contact us</h2>
-<p>Have a question, found a bug or want to suggest a feature? Email us and we'll get back to you as soon as possible.</p>
-<p><a href="mailto:kartalkarabulutbusiness@gmail.com?subject=Pecky%20-%20Support">kartalkarabulutbusiness@gmail.com</a></p>
+      :root {
+        --bg: #0f0f0f;
+        --surface: #1a1a1a;
+        --border: #2a2a2a;
+        --text-primary: #f0f0f0;
+        --text-secondary: #888;
+        --accent: #f2a900;
+        --accent-hover: #d99700;
+      }
 
-<h2>Helpful links</h2>
-<ul>
-<li><a href="delete-account.html">Delete your account</a></li>
-<li>Manage or cancel a subscription in your App Store or Google Play settings.</li>
-</ul>
-</section>
-</main>
-</body>
+      body {
+        background-color: var(--bg);
+        color: var(--text-primary);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 40px 20px;
+      }
+
+      .card {
+        background-color: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 48px 40px;
+        max-width: 480px;
+        width: 100%;
+        text-align: center;
+      }
+
+      .app-icon {
+        width: 80px;
+        height: 80px;
+        border-radius: 18px;
+        background: linear-gradient(135deg, #f2a900, #ffc233);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 24px;
+        font-size: 36px;
+        font-weight: 700;
+        color: #fff;
+        letter-spacing: -1px;
+      }
+
+      h1 {
+        font-size: 26px;
+        font-weight: 700;
+        letter-spacing: -0.5px;
+        margin-bottom: 10px;
+      }
+
+      .subtitle {
+        color: var(--text-secondary);
+        font-size: 15px;
+        line-height: 1.6;
+        margin-bottom: 36px;
+      }
+
+      .divider {
+        border: none;
+        border-top: 1px solid var(--border);
+        margin-bottom: 36px;
+      }
+
+      .contact-label {
+        font-size: 13px;
+        color: var(--text-secondary);
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        margin-bottom: 14px;
+      }
+
+      .contact-btn {
+        display: inline-block;
+        background-color: var(--accent);
+        color: #1a1a1a;
+        text-decoration: none;
+        font-size: 15px;
+        font-weight: 600;
+        padding: 14px 32px;
+        border-radius: 12px;
+        transition: background-color 0.2s ease;
+      }
+
+      .contact-btn:hover {
+        background-color: var(--accent-hover);
+      }
+
+      .footer {
+        margin-top: 40px;
+        font-size: 13px;
+        color: var(--text-secondary);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="app-icon">🐤</div>
+
+      <h1>Pecky</h1>
+      <p class="subtitle">
+        Have a question, found a bug or want to suggest a feature?<br />Get in touch and we'll get back to you.
+      </p>
+
+      <hr class="divider" />
+
+      <p class="contact-label">Support &amp; Contact</p>
+      <a
+        class="contact-btn"
+        href="mailto:kartalkarabulutbusiness@gmail.com?subject=Pecky%20-%20Support"
+      >
+        Send Email
+      </a>
+    </div>
+
+    <p class="footer">&copy; 2026 Pecky. All rights reserved.</p>
+  </body>
 </html>
